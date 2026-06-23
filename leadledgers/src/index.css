@@ -1,0 +1,59 @@
+@import "tailwindcss";
+
+@layer base {
+  html {
+
+    font-family: "MyCustomFont", system-ui, sans-serif;
+
+  }
+  body {
+    @apply text-gray-100 antialiased;
+    background: linear-gradient(135deg, #1a0000, #3b0000, #800000);
+  }
+}
+
+@font-face {
+  font-family: "MyCustomFont";
+  src: url("./assets/fonts/ClarityCity-SemiBold.otf") format("opentype");
+  font-weight: 400;
+  font-style: normal;
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+
+  /* Maroon theme (more saturated / premium look) */
+  .text-maroon {
+    color: #b30000;
+  }
+
+  .text-maroon-dark {
+    color: #5a0000;
+  }
+
+  .bg-maroon {
+    background-color: #800000;
+  }
+
+  .bg-maroon-dark {
+    background-color: #3b0000;
+  }
+
+  .bg-maroon-light {
+    background-color: #ffccd5;
+  }
+
+  .bg-maroon-gradient {
+    background: linear-gradient(135deg, #3b0000, #800000, #b30000);
+  }
+
+  .border-maroon {
+    border-color: #b30000;
+  }
+
+  .border-maroon-dark {
+    border-color: #5a0000;
+  }
+}
